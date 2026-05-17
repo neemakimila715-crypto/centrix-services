@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centrix Digital Services - Dodoma</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fdf2f7;
+            color: #333;
+            text-align: center;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+        }
+
+        /* Sehemu ya Utangulizi */
+        .hero {
+            padding: 40px 20px;
+            background: white;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .hero-content { max-width: 500px; text-align: left; }
+        
+        .hero-image img {
+            width: 200px;
+            border-radius: 50%;
+            border: 5px solid #d63384;
+        }
+
+        /* Kitufe cha Muziki */
+        .btn-play {
+            background-color: #d63384;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(214, 51, 132, 0.2);
+            transition: 0.3s;
+            margin-top: 15px;
+        }
+
+        .btn-play:hover {
+            background-color: #b82a6e;
+            transform: scale(1.05);
+        }
+
+        /* Sehemu ya Huduma */
+        .pricing-section { padding: 40px 20px; }
+        
+        .pricing-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .price-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            width: 280px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-top: 5px solid #d63384;
+        }
+
+        .price {
+            font-size: 24px;
+            font-weight: bold;
+            color: #d63384;
+            margin: 15px 0;
+        }
+
+        /* Sehemu ya Fomu ya WhatsApp */
+        .contact-section {
+            background: white;
+            padding: 40px 20px;
+            max-width: 500px;
+            margin: 20px auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+
+        .contact-section h2, .contact-section p {
+            text-align: center;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+            color: #2c3e50;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        .btn-send-whatsapp {
+            width: 100%;
+            padding: 15px;
+            background-color: #25D366;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 18px;
+            cursor: pointer;
+            margin-top: 20px;
+            box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+            transition: 0.3s;
+        }
+
+        .btn-send-whatsapp:hover {
+            background-color: #128C7E;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            margin-top: 40px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Centrix Digital Services</h1>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Karibu Centrix Animation</h2>
+            <p>Tunatengeneza kadi za harusi za kidijitali (Mini-Websites) na video za matangazo ya biashara yako. Tunapatikana Dodoma!</p>
+            
+            <button class="btn-play" onclick="chezaMuziki()">🎵 Washa Muziki wa Harusi</button>
+        </div>
+        <div class="hero-image">
+            <img src="centrix.png" alt="Centrix Character">
+        </div>
+    </section>
+
+    <section class="pricing-section">
+        <h2>Bei Zetu Za Huduma</h2>
+        <div class="pricing-container">
+            
+            <div class="price-card">
+                <h3>Wedding Mini-Website</h3>
+                <p>Mwaliko wa kisasa wenye picha, muziki wa harusi na ramani ya ukumbini.</p>
+                <p class="price">20,000 TZS</p>
+            </div>
+
+            <div class="price-card">
+                <h3>Story Animation</h3>
+                <p>Hadithi fupi za katuni kwa ajili ya elimu, burudani au kadi za sherehe.</p>
+                <p class="price">120,000 TZS</p>
+            </div>
+
+            <div class="price-card">
+                <h3>WhatsApp Status Ads</h3>
+                <p>Video fupi za sekunde 15 zenye mvuto kwa ajili ya kutangaza bidhaa zako.</p>
+                <p class="price">10,000 TZS</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <h2>Agiza Huduma Hapa</h2>
+        <p>Jaza taarifa zako hapa chini, kisha bonyeza kitufe kutuma oda yako kwenda WhatsApp.</p>
+        
+        <form onsubmit="tumaWhatsApp(event)">
+            <label for="w_name">Jina Lako:</label>
+            <input type="text" id="w_name" placeholder="Mfano: Juma Ally" required>
+
+            <label for="w_phone">Namba Yako ya WhatsApp:</label>
+            <input type="tel" id="w_phone" placeholder="Mfano: 0712345678" required>
+
+            <label for="w_service">Huduma Unayohitaji:</label>
+            <select id="w_service">
+                <option value="Wedding Mini-Website (20,000 TZS)">Wedding Mini-Website - 20,000 TZS</option>
+                <option value="Story Animation (120,000 TZS)">Story Animation - 120,000 TZS</option>
+                <option value="WhatsApp Status Ads (10,000 TZS)">WhatsApp Status Ads - 10,000 TZS</option>
+            </select>
+
+            <label for="w_message">Maelezo ya Ziada (Hiari):</label>
+            <textarea id="w_message" rows="3" placeholder="Andika tarehe ya sherehe au maelezo yoyote..."></textarea>
+
+            <button type="submit" class="btn-send-whatsapp">🟢 Tuma Oda WhatsApp</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Centrix Digital Dodoma.</p>
+    </footer>
+
+    <audio id="weddingMusic" loop>
+        <source src="melodyloops-preview-smile-to-the-sun-2m30s.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        // Kazi ya Kitufe cha Play
+        function chezaMuziki() {
+            var audio = document.getElementById('weddingMusic');
+            var button = document.querySelector('.btn-play');
+            
+            if (audio.paused) {
+                audio.play();
+                button.innerHTML = "⏸️ Zima Muziki";
+                button.style.backgroundColor = "#2c3e50"; // Inabadilika rangi ikicheza
+            } else {
+                audio.pause();
+                button.innerHTML = "🎵 Washa Muziki wa Harusi";
+                button.style.backgroundColor = "#d63384"; // Inarudi pink ikizimwa
+            }
+        }
+
+        // Kazi ya kutuma taarifa WhatsApp
+        function tumaWhatsApp(event) {
+            event.preventDefault();
+
+            // Weka namba yako ya simu hapa (Anza na 255)
+            var namba_yako = "25585334909"; 
+
+            var jina = document.getElementById('w_name').value;
+            var namba_mteja = document.getElementById('w_phone').value;
+            var huduma = document.getElementById('w_service').value;
+            var ujumbe = document.getElementById('w_message').value;
+
+            if(ujumbe == "") { ujumbe = "Sina maelezo ya ziada."; }
+
+            var maandishi_ujumbe = "*Oda Mpya kutoka Tovuti ya Centrix*\n\n" +
+                                   "*Jina:* " + jina + "\n" +
+                                   "*Namba ya WhatsApp:* " + namba_mteja + "\n" +
+                                   "*Huduma:* " + huduma + "\n" +
+                                   "*Maelezo:* " + ujumbe;
+
+            var url = "https://wa.me/" + namba_yako + "?text=" + encodeURIComponent(maandishi_ujumbe);
+            window.open(url, '_blank');
+        }
+    </script>
+
+</body>
+</html>
