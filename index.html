@@ -3,27 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Centrix Digital Services - Dodoma</title>
+    <title>Centrix Digital Wedding Invitations - Dodoma</title>
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #fdf2f7;
-            color: #333;
+            background-color: lavenderblush; /* Rangi ya background laini ya pinki */
+            color: darkslategrey; /* Maandishi yasomeke vizuri */
             text-align: center;
         }
 
         header {
-            background-color: #2c3e50;
-            color: white;
-            padding: 20px;
+            background-color: darkslategrey; /* Juu kabisa iwe na rangi nzito ya heshima */
+            color: gold; /* Maandishi ya dhahabu */
+            padding: 25px;
         }
 
-        /* Sehemu ya Utangulizi */
+        /* Sehemu ya Juu / Utangulizi */
         .hero {
             padding: 40px 20px;
-            background: pale green;
+            background: white;
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
@@ -32,16 +32,18 @@
         }
 
         .hero-content { max-width: 500px; text-align: left; }
+        .hero-content h2 { color: deeppink; }
         
+        /* Katuni ya Mwanzo Juu Kulia Imerudi hapa */
         .hero-image img {
-            width: 200px;
+            width: 150px;
             border-radius: 50%;
-            border: 5px solid #d63384;
+            border: 5px solid deeppink;
         }
 
-        /* Kitufe cha Muziki */
+        /* Kitufe cha Muziki na Katuni */
         .btn-play {
-            background-color: #d63384;
+            background-color: deeppink;
             color: white;
             border: none;
             padding: 12px 25px;
@@ -49,69 +51,83 @@
             font-weight: bold;
             border-radius: 25px;
             cursor: pointer;
-            box-shadow: 0 4px 10px rgba(214, 51, 132, 0.2);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
             transition: 0.3s;
             margin-top: 15px;
         }
 
         .btn-play:hover {
-            background-color: #b82a6e;
+            background-color: hotpink;
             transform: scale(1.05);
         }
 
-        /* Sehemu ya Huduma */
-        .pricing-section { padding: 40px 20px; }
-        
-        .pricing-container {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 20px;
-        }
-
-        .price-card {
-            background: white;
-            padding: 25px;
+        /* Sehemu ya Mfano wa Kadi ya Harusi (Chini) */
+        .sample-section {
+            padding: 40px 20px;
+            background-color: white;
+            max-width: 650px;
+            margin: 30px auto;
             border-radius: 15px;
-            width: 280px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-            border-top: 5px solid #d63384;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border: 3px dashed gold; /* Mstari wa pembeni wa dhahabu */
         }
 
-        .price {
-            font-size: 24px;
-            font-weight: bold;
-            color: #d63384;
-            margin: 15px 0;
+        /* Muundo wa Boksi la Video ya Canva Lililoshushwa Chini */
+        .video-box-container {
+            width: 100%;
+            max-width: 450px; /* Ukubwa mzuri ili video ionekane vizuri */
+            margin: 20px auto; /* Inaiweka katikati kabisa */
+            border-radius: 15px; /* Pembe laini kama kadi yako ya Canva */
+            border: 4px solid darkslategrey; /* Mstari mzito unaoonekana vizuri */
+            overflow: hidden; /* Inafanya video ibaki ndani ya boksi */
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15); /* Kivuli cha kuifanya itokee juu */
         }
 
-        /* Sehemu ya Fomu ya WhatsApp */
+        .video-box-container video {
+            width: 100%;
+            display: block;
+        }
+
+        .wedding-details {
+            font-size: 18px;
+            line-height: 1.8;
+            margin-top: 25px;
+            margin-bottom: 25px;
+        }
+
+        /* Ramani ya Google Maps */
+        .map-container {
+            margin: 20px 0;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Sehemu ya Fomu */
         .contact-section {
             background: white;
             padding: 40px 20px;
             max-width: 500px;
-            margin: 20px auto;
+            margin: 30px auto;
             border-radius: 15px;
             box-shadow: 0 4px 15px rgba(0,0,0,0.1);
             text-align: left;
         }
 
-        .contact-section h2, .contact-section p {
-            text-align: center;
-        }
+        .contact-section h2, .contact-section p { text-align: center; }
 
         label {
             font-weight: bold;
             display: block;
             margin-top: 15px;
-            color: #2c3e50;
+            color: darkslategrey;
         }
 
-        input, select, textarea {
+        input, textarea {
             width: 100%;
             padding: 12px;
             margin-top: 5px;
-            border: 1px solid #ccc;
+            border: 1px solid lightgrey;
             border-radius: 5px;
             box-sizing: border-box;
             font-size: 16px;
@@ -120,7 +136,7 @@
         .btn-send-whatsapp {
             width: 100%;
             padding: 15px;
-            background-color: #25D366;
+            background-color: limegreen;
             color: white;
             border: none;
             border-radius: 5px;
@@ -128,69 +144,73 @@
             font-size: 18px;
             cursor: pointer;
             margin-top: 20px;
-            box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
             transition: 0.3s;
         }
 
-        .btn-send-whatsapp:hover {
-            background-color: #128C7E;
-        }
+        .btn-send-whatsapp:hover { background-color: green; }
 
         footer {
-            background: #2c3e50;
-            color: sky blue;
+            background: darkslategrey;
+            color: white;
             padding: 20px;
             margin-top: 40px;
-            text-align: center;
         }
     </style>
 </head>
 <body>
 
     <header>
-        <h1>Centrix Digital Services</h1>
+        <h1>Centrix Wedding Invitations</h1>
+        <p>Kadi za Harusi na Sherehe za Kidijitali (Mini-Websites)</p>
     </header>
 
     <section class="hero">
         <div class="hero-content">
-            <h2>Karibu Centrix Animation</h2>
-            <p>Tunatengeneza kadi za harusi za kidijitali (Mini-Websites) na video za matangazo ya biashara yako. Tunapatikana Dodoma!</p>
-            
-            <button class="btn-play" onclick="chezaMuziki()">🎵 Washa Muziki wa Harusi</button>
+            <h2>Wagaie Kadi Ndugu na Jamaa kwa Njia ya Kisasa!</h2>
+            <p>Ondokana na kadi za karatasi zinazopotea. Tunakutengenezea tovuti yako maalum (Mini-Website) ya mwaliko wa harusi yenye video ya katuni anayeongea, wimbo mnaoupenda, na ramani ya kufika ukumbini kwa gharama nafuu kabisa ya <b>20,000 TZS</b> tu.</p>
+            <button class="btn-play" onclick="chezaMuziki()">🎵 Washa Mfano wa Kadi</button>
         </div>
         <div class="hero-image">
             <img src="centrix.png" alt="Centrix Character">
         </div>
     </section>
 
-    <section class="pricing-section">
-        <h2>Bei Zetu Za Huduma</h2>
-        <div class="pricing-container">
-            
-            <div class="price-card">
-                <h3>Wedding Mini-Website</h3>
-                <p>Mwaliko wa kisasa wenye picha, muziki wa harusi na ramani ya ukumbini.</p>
-                <p class="price">20,000 TZS</p>
-            </div>
+    <section class="sample-section">
+        <span style="background: deeppink; color: white; padding: 5px 10px; border-radius: 20px; font-size: 12px; font-weight: bold;">MFANO WA KADI (SAMPLE)</span>
+        
+        <p style="font-family: 'Georgia', serif; font-size: 32px; color: deeppink; font-weight: bold; margin-top: 20px; margin-bottom: 10px;">Juma & Mariam</p>
+        
+        <div class="video-box-container">
+            <video id="weddingVideo" loop playsinline>
+                <source src="Beige and Red Wedding Invitation (2).mp4" type="video/mp4">
+                Browser yako haisomi video.
+            </video>
+        </div>
+        
+        <div class="wedding-details">
+            <p>🗓️ <b>TAREHE:</b> 25 Desemba, 2026</p>
+            <p>⏰ <b>MUDA:</b> Saa 8:00 Mchana</p>
+            <p>📍 <b>UKUMBI:</b> Royal Village Hotel, Dodoma</p>
+        </div>
 
-            <div class="price-card">
-                <h3>Story Animation</h3>
-                <p>Hadithi fupi za katuni kwa ajili ya elimu, burudani au kadi za sherehe.</p>
-                <p class="price">120,000 TZS</p>
-            </div>
-
-            <div class="price-card">
-                <h3>WhatsApp Status Ads</h3>
-                <p>Video fupi za sekunde 15 zenye mvuto kwa ajili ya kutangaza bidhaa zako.</p>
-                <p class="price">10,000 TZS</p>
-            </div>
-
+        <h3>📍 Ramani ya Ukumbini:</h3>
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d35.738144!3d-6.194722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1844e50de945f9e1%3A0x2bc9c2fbc3632454!2sRoyal%20Village%20Hotel!5e0!3m2!1sen!2stz!4v1716050000000!5m2!1sen!2stz" 
+                width="100%" 
+                height="300" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
         </div>
     </section>
 
     <section class="contact-section">
-        <h2>Agiza Huduma Hapa</h2>
-        <p>Jaza taarifa zako hapa chini, kisha bonyeza kitufe kutuma oda yako kwenda WhatsApp.</p>
+        <h2>Agiza Kadi Yako Hapa</h2>
+        <p>Jaza taarifa zako hapa chini, kisha bonyeza kitufe kutuma oda yako kwenda WhatsApp ya Centrix.</p>
         
         <form onsubmit="tumaWhatsApp(event)">
             <label for="w_name">Jina Lako:</label>
@@ -199,22 +219,24 @@
             <label for="w_phone">Namba Yako ya WhatsApp:</label>
             <input type="tel" id="w_phone" placeholder="Mfano: 0712345678" required>
 
-            <label for="w_service">Huduma Unayohitaji:</label>
-            <select id="w_service">
-                <option value="Wedding Mini-Website (20,000 TZS)">Wedding Mini-Website - 20,000 TZS</option>
-                <option value="Story Animation (120,000 TZS)">Story Animation - 120,000 TZS</option>
-                <option value="WhatsApp Status Ads (10,000 TZS)">WhatsApp Status Ads - 10,000 TZS</option>
-            </select>
+            <label for="w_details">Majina ya Maharusi & Ukumbi:</label>
+            <textarea id="w_details" rows="3" placeholder="Mfano: Harusi ya 'Kassim & Asha', Ukumbi wa St. Gasper Dodoma..." required></textarea>
 
-            <label for="w_message">Maelezo ya Ziada (Hiari):</label>
-            <textarea id="w_message" rows="3" placeholder="Andika tarehe ya sherehe au maelezo yoyote..."></textarea>
-
-            <button type="submit" class="btn-send-whatsapp">🟢 Tuma Oda WhatsApp</button>
+            <button type="submit" class="btn-send-whatsapp">🟢 Tuma Maelezo WhatsApp</button>
         </form>
+
+        <div style="margin-top: 30px; padding: 15px; background-color: lavenderblush; border: 2px solid gold; border-radius: 10px; text-align: center;">
+    <h3 style="color: deeppink; margin-top: 0;">💳 Jinsi ya Kukamilisha Malipo</h3>
+    <p>Baada ya kutuma maelezo yako WhatsApp, tafadhali kamilisha malipo ya <b>20,000 TZS</b> ili kadi yako ianze kutengenezwa rasmi.</p>
+    <p style="font-size: 18px; margin-bottom: 5px;"><b>Namba ya Malipo:</b></p>
+    <p style="font-size: 22px; color: darkslategrey; font-weight: bold; margin: 0; letter-spacing: 1px;">0782129150</p>
+    <p style="font-size: 14px; color: grey; margin-top: 5px;">(Jina: Lile lililosajiliwa kwenye namba yako)</p>
+</div>
+
     </section>
 
     <footer>
-        <p>&copy; 2026 Centrix Digital Dodoma.</p>
+        <p>© 2026 Centrix Digital Wedding Invitations - Dodoma.</p>
     </footer>
 
     <audio id="weddingMusic" loop>
@@ -222,41 +244,38 @@
     </audio>
 
     <script>
-        // Kazi ya Kitufe cha Play
         function chezaMuziki() {
             var audio = document.getElementById('weddingMusic');
+            var video = document.getElementById('weddingVideo');
             var button = document.querySelector('.btn-play');
             
-            if (audio.paused) {
+            if (video.paused) {
+                video.play();
                 audio.play();
-                button.innerHTML = "⏸️ Zima Muziki";
-                button.style.backgroundColor = "#2c3e50"; // Inabadilika rangi ikicheza
+                button.innerHTML = "⏸️ Zima Mfano";
+                button.style.backgroundColor = "darkslategrey";
             } else {
+                video.pause();
                 audio.pause();
-                button.innerHTML = "🎵 Washa Muziki wa Harusi";
-                button.style.backgroundColor = "#d63384"; // Inarudi pink ikizimwa
+                button.innerHTML = "🎵 Washa Mfano wa Kadi";
+                button.style.backgroundColor = "deeppink";
             }
         }
 
-        // Kazi ya kutuma taarifa WhatsApp
         function tumaWhatsApp(event) {
             event.preventDefault();
 
-            // Weka namba yako ya simu hapa (Anza na 255)
+            // REKEBISHA HAPA: Weka namba yako ya Airtel (Anza na 255)
             var namba_yako = "255685334909"; 
 
             var jina = document.getElementById('w_name').value;
             var namba_mteja = document.getElementById('w_phone').value;
-            var huduma = document.getElementById('w_service').value;
-            var ujumbe = document.getElementById('w_message').value;
+            var maelezo_sherehe = document.getElementById('w_details').value;
 
-            if(ujumbe == "") { ujumbe = "Sina maelezo ya ziada."; }
-
-            var maandishi_ujumbe = "*Oda Mpya kutoka Tovuti ya Centrix*\n\n" +
-                                   "*Jina:* " + jina + "\n" +
+            var maandishi_ujumbe = "*Oda Mpya ya Kadi ya Kidijitali (Wedding Mini-Website)*\n\n" +
+                                   "*Jina la Mteja:* " + jina + "\n" +
                                    "*Namba ya WhatsApp:* " + namba_mteja + "\n" +
-                                   "*Huduma:* " + huduma + "\n" +
-                                   "*Maelezo:* " + ujumbe;
+                                   "*Maelezo ya Sherehe:* " + maelezo_sherehe;
 
             var url = "https://wa.me/" + namba_yako + "?text=" + encodeURIComponent(maandishi_ujumbe);
             window.open(url, '_blank');
